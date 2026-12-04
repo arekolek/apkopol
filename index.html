@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apkopol</title>
+<style>
+:root {
+  --bg: #f7f7f2;
+  --text: #1c1f1a;
+  --muted: #55594f;
+  --accent: #2f6b2f;
+  --card: #ffffff;
+  --border: #d9dbd2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14170f;
+    --text: #e8eae1;
+    --muted: #a3a79b;
+    --accent: #9fd49f;
+    --card: #1d2117;
+    --border: #343a2b;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 36rem; margin: 0 auto; padding: 2.5rem 1rem 3rem; }
+h1 { margin: 0; font-size: 2.25rem; line-height: 1.15; color: var(--accent); }
+.full { margin: 0.25rem 0 0; font-size: 1.1rem; color: var(--muted); }
+.lead { margin: 1.25rem 0 0; }
+section {
+  margin-top: 2rem;
+  padding: 1.25rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+p { margin: 0 0 0.75rem; }
+p:last-child { margin-bottom: 0; }
+.status { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Apkopol</h1>
+  <p class="full">Zakłady Przemysłu Kieszonkowego</p>
+  <p class="lead">Arek Olek's small Android and Wear OS app workshop.</p>
+  <section>
+    <h2>Tennis Score</h2>
+    <p>A Wear OS score keeper for tennis, for singles and doubles. Tap the screen or turn the crown to score a point.</p>
+    <p>A phone app adds statistics, a game-by-game debrief and a live link that friends can follow in a browser.</p>
+    <p class="status">Tennis Score is in testing.</p>
+  </section>
+</main>
+</body>
+</html>
